@@ -1,4 +1,4 @@
-const CACHE_NAME = 'presupuestolisto-v1'; 
+const CACHE_NAME = 'presupuestolisto-v36'; 
 const urlsToCache = [
   './',
   './index.html',
